@@ -1,3 +1,45 @@
+import MenuCard from "@/components/MenuCard";
+const products = [
+  {
+    id: 1,
+    name: "Класичний набір",
+    description: "Популярний товар нашого магазину",
+    price: 250,
+    emoji: "📦",
+    category: "Набори",
+    available: true
+  },
+
+  {
+    id: 2,
+    name: "Преміум набір",
+    description: "Покращена версія продукту",
+    price: 500,
+    emoji: "⭐",
+    category: "Преміум",
+    available: true
+  },
+
+  {
+    id: 3,
+    name: "Спеціальний товар",
+    description: "Тимчасово відсутній",
+    price: 300,
+    emoji: "🔥",
+    category: "Акції",
+    available: false
+  }
+];
+<div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+  {products.map(product => (
+    <MenuCard
+      key={product.id}
+      {...product}
+    />
+  ))}
+
+</div>
 export default function AboutPage() {
   return (
     <main className="min-h-screen p-10">
